@@ -1,0 +1,22 @@
+DEVELOPMENT
+- programming language to be used: python
+- deep learning model to explore: OCR
+- - explore how to tune the DL model OCR to understand my hand-writting patterns; like style of writing letters, spaces between characters and words, style of noting to-dos, questions, follow-ups, and others
+- - explore how to expland models learning to other user's hand-writting patterns
+- plan exact steps for PyTorch
+
+DEPLOYMENT
+- Plan is to deploy this on AWS. explore-
+- - which will be more efficient (and cheaper) - EC2 or lambda?
+- - S3 to be used for storing images, and their text-extractions. plan s3 prefix path for each user & each image
+- - do we need API gateway to expose user-endpoint to phone? also, do we need a domain? (route53)
+- - how much will this cost to me?
+
+TESTING
+- aim is to customise this application for atleast 5 users by the end of march
+- find 3 users who prefer pen-and-paper to make notes & discuss if this application will be helpful to them
+
+USER-EXPERIENCE
+- user input(notes image) needs to be taken from phone camera. (focusing for android for now)
+- extract text and show back to user, include edit option
+- when user says OK, send the extracted text to central note applicaton (google keep/sheet/doc, etc)
